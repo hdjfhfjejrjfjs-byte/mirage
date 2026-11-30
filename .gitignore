@@ -6,3 +6,6 @@
 /sweep-*
 /artifacts/
 __pycache__/
+
+/target/
+Cargo.lock

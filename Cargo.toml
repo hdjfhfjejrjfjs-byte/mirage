@@ -1,0 +1,16 @@
+[package]
+name = "mirage"
+version = "0.2.1"
+edition = "2024"
+license = "MIT"
+description = "Pure-Rust Tokio async TLS ClientHello record splitter for DPI bypass (sing-box / Hiddify finalmask)"
+
+[dependencies]
+sing = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing.git", branch = "v5" }
+thiserror = "2"
+tokio = { version = "1.43", features = ["io-util", "net", "rt", "macros", "sync"] }
+
+[dev-dependencies]
+rcgen = "0.13"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = "0.26"
